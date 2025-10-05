@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Threat Intel Dashboard</title>
+</head>
+<body>
+  <h1>🚨 Threat Intel Dashboard</h1>
+  <table border="1" cellpadding="5" id="alerts"></table>
+  <script>
+    fetch("http://localhost:4000/alerts/json")
+      .then(res => res.json())
+      .then(data => {
+        const table = document.getElementById("alerts");
+        table.innerHTML = `
+          <tr><th>ID</th><th>Source</th><th>Description</th><th>Severity</th></tr>
+          <tr>
+            <td>${data.id}</td>
+            <td>${data.source}</td>
+            <td>${data.description}</td>
+            <td>${data.severity}</td>
+          </tr>`;
+      });
+  </script>
+</body>
+</html>

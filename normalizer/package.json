@@ -1,0 +1,9 @@
+{
+  "name": "normalizer",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "dependencies": {
+    "protobufjs": "^7.2.4"
+  }
+}

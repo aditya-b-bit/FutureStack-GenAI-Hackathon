@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+message Evidence {
+  string type = 1;
+  string value = 2;
+}
+
+message SecurityAlert {
+  string id = 1;
+  string source = 2;
+  string description = 3;
+  repeated Evidence evidences = 4;
+  string severity = 5;
+  string timestamp = 6;
+}
